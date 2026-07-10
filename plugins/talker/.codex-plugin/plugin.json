@@ -1,0 +1,18 @@
+{
+  "name": "talker",
+  "version": "0.1.0",
+  "description": "Preserve project intent and coordinate evidence-backed Codex work.",
+  "author": {
+    "name": "Talker contributors"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Talker",
+    "shortDescription": "Keep Codex aligned with project intent.",
+    "longDescription": "Talker acts as a project steward: it preserves confirmed decisions, investigates repository facts, bounds implementation work, and requires evidence before declaring completion.",
+    "developerName": "Talker contributors",
+    "category": "Productivity",
+    "capabilities": [],
+    "defaultPrompt": "Use $talker to handle this request against the project's confirmed intent and current architecture."
+  }
+}
